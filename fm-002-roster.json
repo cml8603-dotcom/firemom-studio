@@ -1,0 +1,14 @@
+[
+  {
+    "id": "FM002-01",
+    "hash": "aa4bc679b27aba0819a4b05de738b12a65a84b2e70eb5f9a4e303854d1a3e03b",
+    "enabled": true,
+    "expiry": ""
+  },
+  {
+    "id": "FM002-02",
+    "hash": "c0e008de05884b73154dd7cdb1aae5b422f49cd2dad69c7d1c2f24de4ffb5808",
+    "enabled": false,
+    "expiry": ""
+  }
+]
